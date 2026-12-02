@@ -12,7 +12,7 @@
 
 Juego de **Adivina el número**: la computadora elige un número al azar y el jugador tiene intentos limitados para adivinarlo. Después de cada intento recibe una pista (más alto / más bajo). Tiene 3 dificultades, sistema de puntos y récord.
 
-<details>
+<!-- <details> -->
 <summary>Código (juego.sh)</summary>
 
 ```bash
